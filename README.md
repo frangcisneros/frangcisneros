@@ -15,5 +15,6 @@
     <td align="center"><img src="assets/toad-pluma-rosa.jpg" width="150" alt="sapo con sombrero rosa con pluma" /></td>
     <td align="center"><img src="assets/toad-rosa.jpg" width="150" alt="sapo con sombrero rosa" /></td>
     <td align="center"><img src="assets/toad-mago.gif" width="150" alt="sapo con gorro de mago" /></td>
+    <td align="center"><img src="assets/toad-vaquero-negro.jpg" width="150" alt="rana negra con sombrero vaquero negro" /></td>
   </tr>
 </table>
